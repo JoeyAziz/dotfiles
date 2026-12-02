@@ -6,7 +6,7 @@ return {
 	},
 	{
 		"LazyVim/LazyVim",
-		opts = { colorscheme = "mfd-flir" },
+		opts = { colorscheme = "gruber-darker" },
 	},
 	-- Keep fallbacks installed but lazy-loaded
 	{ "rebelot/kanagawa.nvim", lazy = true, opts = { theme = "wave" } },
